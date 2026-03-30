@@ -1,0 +1,156 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Bricolage+Grotesque:wght@300;400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 14 16% 6%;
+  --foreground: 220 20% 93%;
+  --card: 220 30% 10%;
+  --card-foreground: 220 20% 93%;
+  --popover: 220 30% 10%;
+  --popover-foreground: 220 20% 93%;
+  --primary: 220 15% 92%;
+  --primary-foreground: 230 40% 8%;
+  --secondary: 220 25% 16%;
+  --secondary-foreground: 220 20% 85%;
+  --muted: 220 20% 18%;
+  --muted-foreground: 220 15% 65%;
+  --accent: 217 91% 68%;
+  --accent-foreground: 230 40% 8%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 220 25% 22%;
+  --input: 220 25% 16%;
+  --ring: 217 91% 68%;
+  --radius: 0.75rem;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background: #070a14;
+  color: #e8ecf3;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+.portfolio-bg {
+  background: radial-gradient(ellipse at 20% 0%, #1b2f66 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 10%, #3b1b6a 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 100%, #0b1230 0%, transparent 60%),
+    linear-gradient(180deg, #070a14 0%, #0b1230 50%, #070a14 100%);
+  min-height: 100vh;
+  position: relative;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3), inset 0 1px 0
+    rgba(255, 255, 255, 0.1);
+}
+
+.glass-nav {
+  background: rgba(7, 10, 20, 0.7);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 9999px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+}
+
+.glass-input {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  color: #e8ecf3;
+  transition: border-color 0.2s ease;
+}
+.glass-input:focus {
+  outline: none;
+  border-color: rgba(96, 165, 250, 0.5);
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.1);
+}
+.glass-input::placeholder {
+  color: rgba(169, 178, 195, 0.5);
+}
+
+.pill-btn-primary {
+  background: #e9eef7;
+  color: #0b1020;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 0.5rem 1.25rem;
+  transition: all 0.2s ease;
+  border: none;
+  cursor: pointer;
+}
+.pill-btn-primary:hover {
+  background: #fff;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(233, 238, 247, 0.2);
+}
+
+.pill-btn-outline {
+  background: transparent;
+  color: #e8ecf3;
+  border-radius: 9999px;
+  font-weight: 500;
+  font-size: 0.875rem;
+  padding: 0.5rem 1.25rem;
+  transition: all 0.2s ease;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  cursor: pointer;
+}
+.pill-btn-outline:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.skill-pill {
+  background: rgba(96, 165, 250, 0.1);
+  border: 1px solid rgba(96, 165, 250, 0.25);
+  color: #93c5fd;
+  border-radius: 9999px;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+.skill-pill:hover {
+  background: rgba(96, 165, 250, 0.2);
+  border-color: rgba(96, 165, 250, 0.5);
+}
+
+.tag-pill {
+  background: rgba(124, 58, 237, 0.15);
+  border: 1px solid rgba(124, 58, 237, 0.3);
+  color: #a78bfa;
+  border-radius: 9999px;
+  padding: 0.2rem 0.65rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+}
+
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.25;
+  pointer-events: none;
+}
